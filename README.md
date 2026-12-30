@@ -1,87 +1,63 @@
-<h1 align="center">👋 Olá! Eu sou Rafael Maciel</h1>
+<h1 align="center">Rafael Maciel</h1>
+
 <p align="center">
-  <b>Engenheiro de Dados</b> | Databricks | AWS | MDM | Python | SQL | PySpark
+  <b>Engenheiro de Dados | Analytics Engineer</b><br>
+  Databricks · dbt · PySpark<br>
+  Osasco / SP
 </p>
 
 <p align="center">
-  <a href="https://github.com/rafaelsmaciel"><img src="https://img.shields.io/github/followers/rafaelsmaciel?style=social" alt="GitHub followers"></a>
-  <a href="https://www.linkedin.com/in/rafael-smaciel/"><img src="https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/github/languages/top/RafaelSMaciel?color=orange&style=flat-square" alt="Top Language">
+  <a href="https://www.linkedin.com/in/rafael-smaciel/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn"></a>
+  <a href="mailto:rafael-sebastiao@hotmail.com"><img src="https://img.shields.io/badge/E--mail-555555?style=flat-square" alt="E-mail"></a>
 </p>
 
 ---
 
-### 👨‍💻 Sobre mim
+### Sobre mim
 
-Atualmente, atuo na área de **Data Platform** do **Banco Digio**, sendo responsável pela administração e implementação do sistema **MDM (STIBO)**, assegurando a gestão eficiente dos dados mestres e sua integração com demais sistemas empresariais.
+Engenheiro de Dados Pleno no time de **Data Platform** do **Banco Digio**, com 5 anos de experiência em automação e engenharia de dados.
 
-Além disso, atuo na sustentação e administração do ambiente **Databricks**, com foco em:
+- Transformação e modelagem com **dbt, SQL e PySpark** no **Databricks**
+- Um dos administradores da plataforma, participando das definições de arquitetura
+- Governança no **Unity Catalog**, proteção de dados pessoais (PII) e custos (**FinOps**)
 
-- ✅ Resolução de bugs
-- 🔐 Controle de acesso de usuários
-- ⚙️ Configuração de catalogs, clusters e workflows
-- 💾 Ingestão de dados com **PySpark**, garantindo qualidade e integridade
-- 🛠️ Desenvolvimento e manutenção de pipelines de dados
-- 🧮 Criação de **queries SQL** com **DBT**
-- 🧱 Desenvolvimento das camadas Bronze, Silver e Gold
+### Projetos em destaque
 
-Tenho também experiência em ambientes **AWS**, com:
+**Segmentation** · dbt, SQL, Databricks<br>
+Criei o projeto que segmenta os clientes e é a fonte oficial da comunicação do banco.
 
-- IAM Roles · Buckets S3 · EC2 · Secret Manager · Lambda
+**Migração do Databricks da AWS para o Azure**<br>
+Participei da migração de mais de 40 mil artefatos e 190 TB de dados.
 
-📚 Atualmente curso **Ciência da Computação** na **Universidade FAM** e sou formado em **Logística** pela **Etec Professor André Bogasian**.
+**Sincronização de Ligadas** · MDM<br>
+Desenvolvo a integração que mantém os dados sincronizados entre as ligadas do Grupo Bradesco.
 
-Estou sempre em evolução, estudando ferramentas como **Airflow**, **Airbyte**, **Spark**, entre outras tecnologias voltadas à engenharia de dados.
+**[Sistema de gestão para clínica de estética](https://github.com/RafaelSMaciel/jaqueline-aranha-estetica)** · Django, PostgreSQL<br>
+TCC na FAM: agendamento e prontuários. Lidero o grupo.
 
----
+### Resultados
 
-### 🛠️ Tecnologias e Ferramentas
+- Cerca de **40% de redução** nos custos da plataforma, ajustando clusters e otimizando pipelines
+- Mais de **200 TB** a menos de armazenamento, movendo tabelas sem uso para cold storage
 
-#### 💡 Linguagens & Processamento
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![PySpark](https://img.shields.io/badge/PySpark-F37626?style=for-the-badge&logo=apachespark&logoColor=white)
+### Tecnologias
 
-#### ☁️ Cloud & Big Data
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks-E60027?style=for-the-badge&logo=databricks&logoColor=white)
-![DBT](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
+| Área | Ferramentas |
+|---|---|
+| **Dados** | dbt Core, dbt Cloud, SQL, Spark SQL, PySpark, Python |
+| **Modelagem** | Medallion, Data Vault, Star e Galaxy Schema |
+| **Plataforma** | Databricks, Unity Catalog, Delta Lake, Auto Loader, Liquid Clustering |
+| **Cloud** | AWS (S3, Glue, Lambda, Athena, EMR, Step Functions), Azure (Databricks, ADLS Gen2, Key Vault) |
+| **Governança e DevOps** | Data Contracts, MDM (Stibo), FinOps, GitHub Actions, Git |
 
-#### 🔄 Orquestração & MDM
-![Apache Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
-![Airbyte](https://img.shields.io/badge/Airbyte-4B32C3?style=for-the-badge&logo=data&logoColor=white)
-![STIBO](https://img.shields.io/badge/STIBO-Data%20MDM-green?style=for-the-badge)
+### Certificações
 
----
+- AWS Certified Cloud Practitioner
+- AWS Databricks Platform Architect
+- Databricks Performance Optimization
 
-### 📜 Certificações
+### Formação e idiomas
 
-| Certificação                         | Instituição                    
-|-------------------------------------|--------------------------------|
-| Databricks Fundamentals             | Databricks                     |
-| AWS Certified Cloud Practitioner    | Amazon Web Services (AWS)      |
-
----
-
-### 📫 Contato
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/rafael-smaciel/)
-- 📧 rafael-sebastiao@hotmail.com
-- 🗂️ [GitHub](https://github.com/rafael-smaciel)
-
----
-
-### ✨ Curiosidades
-
-- 🎯 Em constante evolução no mundo dos dados
-- 📚 Estudando **Airflow**, **Airbyte** e **arquitetura de dados**
-- 🤝 Aberto a colaborações em projetos de engenharia de dados
-
----
-
-### 📊 Estatísticas do GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rafaelsmaciel&show_icons=true&theme=radical&count_private=true&hide=prs" height="180">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafaelsmaciel&layout=compact&theme=radical" height="180">
-</p>
+- **Ciências da Computação**, Centro Universitário FAM (conclusão em dezembro de 2026)
+- **Técnico em Logística**, Etec Professor André Bogasian (2022)
+- Português (nativo), inglês (intermediário), espanhol (básico)
